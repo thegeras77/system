@@ -1,0 +1,15 @@
+{
+  "name": "keystore-fivem",
+  "version": "1.0.0",
+  "description": "KeyStore — Scripts Premium FiveM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
